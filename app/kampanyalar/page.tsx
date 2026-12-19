@@ -44,7 +44,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/edcsssaaa_0_MC/8874587914290.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/edcsssaaa_0_MC/8874587914290.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/shell" className="campaign-desc">CarrefourSA Alışverişlerinize Yakıt Puan, Shell Alışverişlerinize CarrefourSA Puan Hediye!</a>
@@ -60,7 +60,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/trhrnrnr_0_MC/8873738764338.png" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/trhrnrnr_0_MC/8873738764338.png" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/enuygun-ucak" className="campaign-desc">Enuygun’dan Uçak Biletlerinde 200 TL İndirim!</a>
@@ -76,7 +76,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/wscxdds_0_MC/8874147577906.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/wscxdds_0_MC/8874147577906.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/jackjones" className="campaign-desc">Payfour Kullanıcılarına Jack&amp;Jones Mağazalarında %20 İndirim!</a>
@@ -92,7 +92,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/ddcvvvwws_0_MC/8873738567730.png" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/ddcvvvwws_0_MC/8873738567730.png" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/enuygun-otel" className="campaign-desc">Enuygun’dan Otel Rezervasyonlarında %10 İndirim!</a>
@@ -108,7 +108,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/rrfffddddd_0_MC/8874276683826.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/rrfffddddd_0_MC/8874276683826.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/starbucks" className="campaign-desc">Starbucks Mobil'de 5 Yıldız Kazan!</a>
@@ -124,7 +124,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/ehhjnnnn_0_MC/8874675961906.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/ehhjnnnn_0_MC/8874675961906.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/payfour-sigortamnet" className="campaign-desc">Sigortam.net’te Poliçe Alımlarında 2.250 TL’ye Varan Payfour Bakiyesi Hediye!</a>
@@ -140,7 +140,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/dndndmd_0_MC/8873526951986.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/dndndmd_0_MC/8873526951986.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/payfour-puan" className="campaign-desc">Payfour ile Ödemelerde %5 Puan!</a>
@@ -156,7 +156,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/dccvvcccc_0_MC/8873251176498.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/dccvvcccc_0_MC/8873251176498.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/payfour-150tl-puan" className="campaign-desc">Payfour ile Ödemelere 150 TL Puan!</a>
@@ -172,7 +172,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/gdndndnd_0_MC/8874147512370.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/gdndndnd_0_MC/8874147512370.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/jackjones-online" className="campaign-desc">Payfour Kullanıcılarına Jack&amp;Jones Web Sitesi ve Uygulamasında %20 İndirim!</a>
@@ -188,7 +188,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/wsxcvvv_0_MC/8873730900018.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/wsxcvvv_0_MC/8873730900018.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/tami-payfour" className="campaign-desc">Tami Kart ile Payfour’a Özel 150 TL Nakit İade!</a>
@@ -204,7 +204,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/ffghjkl_0_MC/8873251733554.jpg" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/ffghjkl_0_MC/8873251733554.jpg" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/payfour-0-faiz-2-taksit" className="campaign-desc">Vade Farksız 2 Taksitte Öde!</a>
@@ -220,7 +220,7 @@ export default async function KampanyalarPage() {
                         <div className="campaign-box-middle">
                             <div className="row">
                                 <div className="campaign-box-middle-right col-xs-12">
-                                    <div><img decoding="async" loading="lazy" src="/api/csfour-proxy/bannerimage/556fggg_0_MC/8874453925938.png" className="img-responsive center-block" /></div>
+                                    <div><img decoding="async" loading="lazy" src="/img/csfour/bannerimage/556fggg_0_MC/8874453925938.png" className="img-responsive center-block" /></div>
                                 </div>
                                 <div className="campaign-box-middle-left col-xs-12 m-0">
                                     <a href="/kampanya/payfouryandex" className="campaign-desc">Yandex Al ile Payfour'da 200 TL Bakiye Hediye!</a>

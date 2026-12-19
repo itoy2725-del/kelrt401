@@ -58,7 +58,7 @@ export default function OdemeOnayPage() {
                     </div>
                     <div style={{ position: 'absolute', top: '5px', right: '10px' }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/api/csfour-proxy/staticimage/carrefoursacom-logo.svg" alt="CarrefourSA" style={{ height: '30px', objectFit: 'contain' }} />
+                        <img src="/img/csfour/staticimage/carrefoursacom-logo.svg" alt="CarrefourSA" style={{ height: '30px', objectFit: 'contain' }} />
                     </div>
                 </div>
                 <div id="approve-page">

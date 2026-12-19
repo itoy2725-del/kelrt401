@@ -19,13 +19,26 @@ export default function CartItem({ item }: CartItemProps) {
         }).format(price / 100);
     };
 
+    // DB URL'ini yerel host'a çevir (https://images.csfour.com/... -> /img/csfour/...)
+    const getFirstImage = () => {
+        const url = item.product.image_url || '';
+        if (!url) return '/img/placeholder.png';
+        const firstUrl = url.split(',')[0]?.trim() || '';
+        if (!firstUrl) return '/img/placeholder.png';
+        if (firstUrl.includes('images.csfour.com/')) {
+            return firstUrl.replace('https://images.csfour.com/', '/img/csfour/');
+        }
+        return firstUrl;
+    };
+    const itemImage = getFirstImage();
+
     return (
         <div className="bg-white rounded-xl p-4 shadow-sm">
             <div className="flex gap-4">
                 {/* Ürün Resmi */}
                 <div className="relative w-20 h-20 flex-shrink-0 bg-gray-50 rounded-lg overflow-hidden">
                     <Image
-                        src={item.product.image_url || '/img/placeholder.png'}
+                        src={itemImage}
                         alt={item.product.name}
                         fill
                         className="object-contain p-1"

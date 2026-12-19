@@ -76,7 +76,7 @@ export default function Header() {
                     <Link href="/" style={{ flexShrink: 0, display: "flex", alignItems: "center" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/carrefoursacom-logo.svg"
+                            src="/img/csfour/staticimage/carrefoursacom-logo.svg"
                             alt="CarrefourSA"
                             className="header-logo"
                             style={{ height: "32px", width: "auto", maxWidth: "150px" }}
@@ -94,7 +94,7 @@ export default function Header() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/call-center-icon.svg"
+                            src="/img/csfour/staticimage/call-center-icon.svg"
                             alt="Sizi Dinliyoruz"
                             className="header-headset"
                             style={{ width: "38px", height: "34px" }}
@@ -204,7 +204,7 @@ export default function Header() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/Icon-shopping-cart-blue.png"
+                            src="/img/csfour/staticimage/Icon-shopping-cart-blue.png"
                             alt="sepet"
                             style={{ width: "20px", height: "18px", objectFit: "contain" }}
                         />
@@ -356,7 +356,7 @@ export default function Header() {
                 }}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                        src="/api/csfour-proxy/staticimage/carrefoursacom-logo.svg"
+                        src="/img/csfour/staticimage/carrefoursacom-logo.svg"
                         alt="CarrefourSA"
                         style={{ height: "26px", filter: "brightness(0) invert(1)", maxWidth: "150px" }}
                     />
@@ -396,7 +396,7 @@ export default function Header() {
                 >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                        src="/api/csfour-proxy/staticimage/user-profile-icon.svg"
+                        src="/img/csfour/staticimage/user-profile-icon.svg"
                         alt="user"
                         style={{ width: "28px", height: "28px" }}
                     />
@@ -453,7 +453,7 @@ export default function Header() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/Icon-shopping-cart-blue.png"
+                            src="/img/csfour/staticimage/Icon-shopping-cart-blue.png"
                             alt="sepet"
                             style={{ width: "22px", height: "20px", objectFit: "contain" }}
                         />

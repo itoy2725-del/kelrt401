@@ -64,7 +64,7 @@ export default function UrunDetayPage() {
         const images = imageUrl.split(',').map(url => {
             const trimmed = url.trim();
             if (trimmed.includes('images.csfour.com/')) {
-                return trimmed.replace('https://images.csfour.com/', '/api/csfour-proxy/');
+                return trimmed.replace('https://images.csfour.com/', '/img/csfour/');
             }
             return trimmed;
         }).filter(url => url.length > 0);
@@ -329,7 +329,7 @@ export default function UrunDetayPage() {
                 <div style={{ marginBottom: 14, paddingBottom: 14, borderBottom: '1px solid #eee' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 10 }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/api/csfour-proxy/staticimage/cargo-free-motorcycle.png" alt="" width={28} height={24} />
+                        <img src="/img/csfour/staticimage/cargo-free-motorcycle.png" alt="" width={28} height={24} />
                         <div>
                             <p style={{ fontSize: 13, fontWeight: 600, color: '#45b02a', margin: 0 }}>Ücretsiz Teslimat</p>
                             <p style={{ fontSize: 11, color: '#999', margin: '2px 0 0' }}>⚡Aynı Gün Kargo</p>
@@ -359,7 +359,7 @@ export default function UrunDetayPage() {
                         }}
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/api/csfour-proxy/bannerimage/UrunBilgi2023_0_MC/8851736068146.png" alt="" width={26} height={26} style={{ flexShrink: 0 }} />
+                        <img src="/img/csfour/bannerimage/UrunBilgi2023_0_MC/8851736068146.png" alt="" width={26} height={26} style={{ flexShrink: 0 }} />
                         <span style={{ flex: 1, fontSize: 14, fontWeight: 600, color: NAVY, textAlign: 'left' }}>Ürün Bilgileri</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style={{ transform: openTab === 'info' ? 'rotate(180deg)' : 'rotate(0)', transition: 'transform .2s', flexShrink: 0 }}>
                             <path d="M6 9l6 6 6-6" stroke={BLUE} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -382,7 +382,7 @@ export default function UrunDetayPage() {
                         }}
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/api/csfour-proxy/bannerimage/TaksitBilgi2023_0_MC/8851736035378.png" alt="" width={30} height={26} style={{ flexShrink: 0 }} />
+                        <img src="/img/csfour/bannerimage/TaksitBilgi2023_0_MC/8851736035378.png" alt="" width={30} height={26} style={{ flexShrink: 0 }} />
                         <span style={{ flex: 1, fontSize: 14, fontWeight: 600, color: NAVY, textAlign: 'left' }}>Taksit Bilgileri</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style={{ transform: openTab === 'installment' ? 'rotate(180deg)' : 'rotate(0)', transition: 'transform .2s', flexShrink: 0 }}>
                             <path d="M6 9l6 6 6-6" stroke={BLUE} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -405,7 +405,7 @@ export default function UrunDetayPage() {
                         }}
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/api/csfour-proxy/bannerimage/Garantiade2023_0_MC/8851735871538.png" alt="" width={30} height={26} style={{ flexShrink: 0 }} />
+                        <img src="/img/csfour/bannerimage/Garantiade2023_0_MC/8851735871538.png" alt="" width={30} height={26} style={{ flexShrink: 0 }} />
                         <span style={{ flex: 1, fontSize: 14, fontWeight: 600, color: NAVY, textAlign: 'left' }}>İade Süreçleri</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style={{ transform: openTab === 'return' ? 'rotate(180deg)' : 'rotate(0)', transition: 'transform .2s', flexShrink: 0 }}>
                             <path d="M6 9l6 6 6-6" stroke={BLUE} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -427,7 +427,7 @@ export default function UrunDetayPage() {
                             {similarProducts.map((sp) => {
                                 const spImgRaw = (sp.image_url || '').split(',')[0]?.trim() || '/img/placeholder.png';
                                 const spImg = spImgRaw.includes('images.csfour.com/')
-                                    ? spImgRaw.replace('https://images.csfour.com/', '/api/csfour-proxy/')
+                                    ? spImgRaw.replace('https://images.csfour.com/', '/img/csfour/')
                                     : spImgRaw;
                                 const spHasDiscount = sp.regular_price > sp.price;
                                 const spDiscount = spHasDiscount ? Math.round((1 - sp.price / sp.regular_price) * 100) : 0;

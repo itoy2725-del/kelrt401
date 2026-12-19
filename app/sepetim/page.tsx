@@ -25,7 +25,7 @@ export default function SepetimPage() {
         if (!imageUrl) return '/img/placeholder.png';
         const firstUrl = imageUrl.split(',')[0]?.trim() || '/img/placeholder.png';
         if (firstUrl.includes('images.csfour.com/')) {
-            return firstUrl.replace('https://images.csfour.com/', '/api/csfour-proxy/');
+            return firstUrl.replace('https://images.csfour.com/', '/img/csfour/');
         }
         return firstUrl;
     };
@@ -394,7 +394,7 @@ export default function SepetimPage() {
             }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                    src="/api/csfour-proxy/staticimage/cargo-free-motorcycle.png"
+                    src="/img/csfour/staticimage/cargo-free-motorcycle.png"
                     alt="Ücretsiz Teslimat"
                     width={33}
                     height={31}

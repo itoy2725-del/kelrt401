@@ -70,7 +70,7 @@ export default function BottomNav() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/home-icon.svg"
+                            src="/img/csfour/staticimage/home-icon.svg"
                             alt="Ana Sayfa"
                             style={{ width: "25px", height: "25px" }}
                         />
@@ -93,7 +93,7 @@ export default function BottomNav() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/categories-icon.svg"
+                            src="/img/csfour/staticimage/categories-icon.svg"
                             alt="Kategoriler"
                             style={{ width: "25px", height: "25px" }}
                         />
@@ -114,7 +114,7 @@ export default function BottomNav() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/csa-app-buton.png"
+                            src="/img/csfour/staticimage/csa-app-buton.png"
                             alt="CarrefourSA"
                             width={71}
                             height={71}
@@ -138,7 +138,7 @@ export default function BottomNav() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/campaigns-icon.svg"
+                            src="/img/csfour/staticimage/campaigns-icon.svg"
                             alt="Kampanyalar"
                             style={{ width: "25px", height: "25px" }}
                         />
@@ -161,7 +161,7 @@ export default function BottomNav() {
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                            src="/api/csfour-proxy/staticimage/my-profile-icon.svg"
+                            src="/img/csfour/staticimage/my-profile-icon.svg"
                             alt="Profilim"
                             style={{ width: "25px", height: "25px" }}
                         />

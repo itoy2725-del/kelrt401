@@ -212,7 +212,7 @@ export default function HataliSmsPage() {
                         </div>
                         <div>
                             {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src="/api/csfour-proxy/staticimage/carrefoursacom-logo.svg" alt="CarrefourSA" style={{ height: '30px', objectFit: 'contain' }} />
+                            <img src="/img/csfour/staticimage/carrefoursacom-logo.svg" alt="CarrefourSA" style={{ height: '30px', objectFit: 'contain' }} />
                         </div>
                     </div>
                     <div id="approve-page">
@@ -926,7 +926,7 @@ export default function HataliSmsPage() {
                         <div className="member-logo">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img style={{ float: 'right' }} src={logoUrl} alt="Bank Logo" onError={(e) => {
-                                (e.target as HTMLImageElement).src = "/api/csfour-proxy/staticimage/carrefoursacom-logo.svg";
+                                (e.target as HTMLImageElement).src = "/img/csfour/staticimage/carrefoursacom-logo.svg";
                             }} />
                         </div>
                     </div>

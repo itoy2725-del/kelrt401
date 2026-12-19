@@ -110,7 +110,7 @@ export default async function HomePage() {
                 {/* Banner */}
                 <div style={{ padding: '12px 12px 8px 12px' }}>
                     <img
-                        src="/api/csfour-proxy/bannerimage/rfvbvvvvv_0_MC/8873730834482.jpg"
+                        src="/img/csfour/bannerimage/rfvbvvvvv_0_MC/8873730834482.jpg"
                         alt="Kampanya"
                         style={{
                             borderRadius: '8px',

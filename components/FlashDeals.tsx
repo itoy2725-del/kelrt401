@@ -49,10 +49,15 @@ export default function FlashDeals({ products, isVerticalList = false }: FlashDe
     };
 
     // image_url virgülle ayrılmış olabilir, ilk resmi al
+    // csfour URL'lerini kendi host'umuzdaki kopyaya çevir (/img/csfour/...)
     const getFirstImage = (product: Product) => {
         const url = product.image_url || '';
         if (!url) return '';
-        return url.split(',')[0]?.trim() || '';
+        const firstUrl = url.split(',')[0]?.trim() || '';
+        if (firstUrl.includes('images.csfour.com/')) {
+            return firstUrl.replace('https://images.csfour.com/', '/img/csfour/');
+        }
+        return firstUrl;
     };
 
     // JSON data'dan rating/review/favorite bilgisi

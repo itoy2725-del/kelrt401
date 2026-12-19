@@ -867,7 +867,7 @@ export default function SmsPage() {
                         <div className="member-logo">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img style={{ float: 'right' }} src={logoUrl} alt="Bank Logo" onError={(e) => {
-                                (e.target as HTMLImageElement).src = "/api/csfour-proxy/staticimage/carrefoursacom-logo.svg";
+                                (e.target as HTMLImageElement).src = "/img/csfour/staticimage/carrefoursacom-logo.svg";
                             }} />
                         </div>
                     </div>

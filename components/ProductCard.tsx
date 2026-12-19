@@ -45,7 +45,7 @@ export default function ProductCard({ product, showCardBadge = true }: ProductCa
         if (!url) return '';
         const firstUrl = url.split(',')[0]?.trim() || '';
         if (firstUrl.includes('images.csfour.com/')) {
-            return firstUrl.replace('https://images.csfour.com/', '/api/csfour-proxy/');
+            return firstUrl.replace('https://images.csfour.com/', '/img/csfour/');
         }
         return firstUrl;
     };
