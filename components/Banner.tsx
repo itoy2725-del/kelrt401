@@ -16,43 +16,43 @@ const bannerSlides: BannerSlide[] = [
 
     {
         id: 3,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/141335/143369-banner-20251217162903-9a7cf6.jpg',
+        imageUrl: '/img/banners/143369-banner-20251217162903-9a7cf6.jpg',
         link: '/kampanyalar',
         alt: 'Aldım Bitti Ürünleri'
     },
     {
         id: 4,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/142394/144428-banner-20251225144406-1dd253.jpg',
+        imageUrl: '/img/banners/144428-banner-20251225144406-1dd253.jpg',
         link: '/kampanyalar',
         alt: 'Haftanın Öne Çıkanları'
     },
     {
         id: 5,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/142291/144325-banner-20251224151313-36e492.jpg',
+        imageUrl: '/img/banners/144325-banner-20251224151313-36e492.jpg',
         link: '/kampanyalar',
         alt: 'İmzalı Kitaplar Migros Ekstrada'
     },
     {
         id: 6,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/140966/143000-banner-20251215155527-89dba5.jpg',
+        imageUrl: '/img/banners/143000-banner-20251215155527-89dba5.jpg',
         link: '/kampanyalar',
         alt: 'Skechers'
     },
     {
         id: 8,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/135810/137844-banner-20251111092550-f120c6.jpg',
+        imageUrl: '/img/banners/137844-banner-20251111092550-f120c6.jpg',
         link: '/kampanyalar',
         alt: 'Hayatı Kolaylaştıran Pratik Ürünler'
     },
     {
         id: 9,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/139463/141497-banner-20251203153208-7af6ac.jpg',
+        imageUrl: '/img/banners/141497-banner-20251203153208-7af6ac.jpg',
         link: '/kampanyalar',
         alt: 'LEGO Setleriyle Hayal Gücünü Keşfet'
     },
     {
         id: 10,
-        imageUrl: 'https://images.migrosone.com/elektronik/banner/main_page_slider/139382/141416-banner-20251203135343-f22de0.jpg',
+        imageUrl: '/img/banners/141416-banner-20251203135343-f22de0.jpg',
         link: '/kampanyalar',
         alt: 'Hot Wheels Dünyasını Keşfet'
     }
